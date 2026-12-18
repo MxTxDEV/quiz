@@ -111,3 +111,11 @@ E2E desta página: `BASE_URL=... node e2e/rota.mjs` (testa os 4 perfis, celular/
 em `src/lib/security/rate-limit.ts`); importação automática de investimento das plataformas de anúncio
 (hoje lançado manualmente). Os mapeamentos de Hotmart/Kiwify seguem a documentação pública dos
 webhooks — valide com um evento de teste da plataforma antes de usar em produção.
+
+## Material pago (pasta public/acesso)
+
+Cada produto vendido fica em `public/acesso/<pasta>/`, e o nome da pasta funciona como senha do link de entrega que a Kiwify manda ao comprador. Por isso:
+
+- Não escreva o link completo em documentos do repositório. Ele fica só no painel da Kiwify.
+- Este repositório precisa ser **privado** no GitHub: num repositório público, qualquer pessoa vê as pastas e baixa os PDFs direto daqui.
+- Se um link vazar, gere a pasta de novo com outro código (constantes em `ebook/build.mjs` e `produtos/traco-e-conta/gerar.mjs`) e troque o link na Kiwify.

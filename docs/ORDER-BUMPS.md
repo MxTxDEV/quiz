@@ -8,7 +8,7 @@ São dois complementos **reais e entregáveis**, que **não repetem** o que já 
 | O que é | Planilha .xlsx com fórmulas (4 abas) + guia rápido em PDF | PDF com 30 legendas, 20 status, 6 bios, mensagens automáticas, 4 roteiros e modelo de catálogo |
 | Por que complementa | O guia ensina a fórmula do preço (Cap. 4); a planilha faz a conta | O guia de clientes ensina a conversar; o kit ensina a ser lembrado |
 | Preço sugerido | **R$ 9,90** | **R$ 12,90** |
-| Link de acesso (entrega) | `https://rotainvisivel.vercel.app/acesso/calculadora-preco-cexjcg6epw/` | `https://rotainvisivel.vercel.app/acesso/kit-divulgacao-zyuukvr6xb/` |
+| Link de acesso (entrega) | Só no painel da Kiwify (pasta em `public/acesso/`) | Só no painel da Kiwify (pasta em `public/acesso/`) |
 | Imagem do bump | `marketing/order-bumps/png/bump-1-calculadora.png` | `marketing/order-bumps/png/bump-2-kit-divulgacao.png` |
 
 Os dois preços ficam abaixo do produto principal (R$ 19,90), o que costuma facilitar a decisão por impulso. Juntos, o pedido completo vai a R$ 42,70. Não há preço riscado nem "de/por": o preço é o preço.
