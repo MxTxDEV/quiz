@@ -13,9 +13,9 @@ Nada foi copiado da oferta de referência. Dela, só o formato de low ticket ins
 |---|---|
 | Página de vendas | `public/traco-e-conta/index.html`, no ar em `https://rotainvisivel.vercel.app/traco-e-conta` |
 | Configuração da página (pixel e checkouts) | `public/traco-e-conta/config.js` |
-| Kit Básico: 16 PDFs + gabarito | `https://rotainvisivel.vercel.app/acesso/traco-e-conta-basico-r7m2k9wq/` |
-| 5 apostilas bônus + gabarito | `https://rotainvisivel.vercel.app/acesso/traco-e-conta-bonus-x4p8n3vd/` |
-| Kit Completo: Básico + bônus, em uma página | `https://rotainvisivel.vercel.app/acesso/traco-e-conta-completo-h6t9c2ja/` |
+| Kit Básico: 16 PDFs + gabarito | Link de entrega só no painel da Kiwify (pasta em `public/acesso/`) |
+| 5 apostilas bônus + gabarito | Link de entrega só no painel da Kiwify (pasta em `public/acesso/`) |
+| Kit Completo: Básico + bônus, em uma página | Link de entrega só no painel da Kiwify (pasta em `public/acesso/`) |
 | Logo, ícone, foto de perfil, capas | `produtos/traco-e-conta/marca/` |
 | 8 criativos (feed 4:5 e stories 9:16) | `marketing/meta-ads/traco-e-conta/png/` |
 | Gerar tudo de novo | `node produtos/traco-e-conta/gerar.mjs`, depois `marca.mjs`, depois `node marketing/meta-ads/traco-e-conta/gerar.mjs` |
